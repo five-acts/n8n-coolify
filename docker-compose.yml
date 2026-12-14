@@ -4,7 +4,9 @@ services:
   n8n:
     build:
       context: .
-    image: n8nio/n8n:2.2.4
+      args:
+        N8N_VERSION: "3.5.8"
+    image: n8nio/n8n:3.5.8
     container_name: n8n-coolify
     restart: unless-stopped
     ports:
